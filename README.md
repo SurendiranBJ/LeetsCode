@@ -497,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/SurendiranBJ/LeetsCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/SurendiranBJ/LeetsCode/tree/master/0112-path-sum) |
 | [0322-coin-change](https://github.com/SurendiranBJ/LeetsCode/tree/master/0322-coin-change) |
 | [0365-water-and-jug-problem](https://github.com/SurendiranBJ/LeetsCode/tree/master/0365-water-and-jug-problem) |
@@ -606,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/SurendiranBJ/LeetsCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/SurendiranBJ/LeetsCode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/SurendiranBJ/LeetsCode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0655-print-binary-tree](https://github.com/SurendiranBJ/LeetsCode/tree/master/0655-print-binary-tree) |
@@ -615,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0103-binary-tree-zigzag-level-order-traversal](https://github.com/SurendiranBJ/LeetsCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/SurendiranBJ/LeetsCode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/SurendiranBJ/LeetsCode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0655-print-binary-tree](https://github.com/SurendiranBJ/LeetsCode/tree/master/0655-print-binary-tree) |
