@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3978-unique-middle-element](https://github.com/SurendiranBJ/LeetsCode/tree/master/3978-unique-middle-element) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/SurendiranBJ/LeetsCode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/SurendiranBJ/LeetsCode/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/SurendiranBJ/LeetsCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3889-mirror-frequency-distance](https://github.com/SurendiranBJ/LeetsCode/tree/master/3889-mirror-frequency-distance) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/SurendiranBJ/LeetsCode/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Matrix
 |  |
 | ------- |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/SurendiranBJ/LeetsCode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3889-mirror-frequency-distance](https://github.com/SurendiranBJ/LeetsCode/tree/master/3889-mirror-frequency-distance) |
 | [3978-unique-middle-element](https://github.com/SurendiranBJ/LeetsCode/tree/master/3978-unique-middle-element) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/SurendiranBJ/LeetsCode/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/SurendiranBJ/LeetsCode/tree/master/3745-maximize-expression-of-three-elements) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/SurendiranBJ/LeetsCode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Greedy
 |  |
 | ------- |
@@ -474,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/SurendiranBJ/LeetsCode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/SurendiranBJ/LeetsCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3819-rotate-non-negative-elements](https://github.com/SurendiranBJ/LeetsCode/tree/master/3819-rotate-non-negative-elements) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Backtracking
 |  |
 | ------- |
@@ -494,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/SurendiranBJ/LeetsCode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/SurendiranBJ/LeetsCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/SurendiranBJ/LeetsCode/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -670,4 +676,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/SurendiranBJ/LeetsCode/tree/master/2301-match-substring-after-replacement) |
+## Ordered Set
+|  |
+| ------- |
+| [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 <!---LeetCode Topics End-->
