@@ -306,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/SurendiranBJ/LeetsCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/SurendiranBJ/LeetsCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/SurendiranBJ/LeetsCode/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/SurendiranBJ/LeetsCode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/SurendiranBJ/LeetsCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/SurendiranBJ/LeetsCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/SurendiranBJ/LeetsCode/tree/master/3746-minimum-string-length-after-balanced-removals) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/SurendiranBJ/LeetsCode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3889-mirror-frequency-distance](https://github.com/SurendiranBJ/LeetsCode/tree/master/3889-mirror-frequency-distance) |
 ## Sorting
 |  |
@@ -479,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/SurendiranBJ/LeetsCode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/SurendiranBJ/LeetsCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3819-rotate-non-negative-elements](https://github.com/SurendiranBJ/LeetsCode/tree/master/3819-rotate-non-negative-elements) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/SurendiranBJ/LeetsCode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/SurendiranBJ/LeetsCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Backtracking
 |  |
